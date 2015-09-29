@@ -10,5 +10,6 @@ Then list the linux kernels contained in the /boot directory
 
 This will list all kernels. To delete these old kernels, run the following command:
 `sudo apt-get purge linux-image-x.x.x.x-generic `
+
 `sudo apt-get autoremove`will remove all unused kernels.
 
