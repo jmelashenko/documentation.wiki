@@ -2,7 +2,7 @@
 
 From 'Steve in Singapore':
 
-`1. Go to Finder
+>1. Go to Finder
 
 2. Look for library in favourites.
 
@@ -18,4 +18,4 @@ From 'Steve in Singapore':
 
 8. Re-boot and you should be good to go.
 
-9. If Ok drag the folder off your decktop  into trash !!`
+9. If Ok drag the folder off your decktop  into trash !!
