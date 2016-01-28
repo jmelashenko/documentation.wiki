@@ -1,6 +1,7 @@
 [This](https://discussions.apple.com/thread/5521104?start=0&tstart=0) excellent post fixes this issue.
 
 From 'Steve in Singapore':
+
 `1. Go to Finder
 
 2. Look for library in favourites.
