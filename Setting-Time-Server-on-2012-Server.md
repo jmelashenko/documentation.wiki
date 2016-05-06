@@ -9,5 +9,7 @@ To resolve this issue, I used these resources:
 Once I unchecked "Time Synchronization" in Integrated Servers of the VM (Hyper-V) and then ran the following commands, the time reset and was accurate on the VM DC.
 
 `net stop w32time`
+
 `w32tm /config /syncfromflags:manual /manualpeerlist:"time-a.nist.gov, time-b.nist.gov, time-c.nist.gov, time-d.nist.gov"`
+
 `w32tm /config /reliable:yes`
